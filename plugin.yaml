@@ -1,0 +1,12 @@
+name: hermes-plus
+label: Hermes+
+kind: standalone
+version: 1.0.0
+author: Gioxsc
+homepage: https://github.com/Gioxsc/hermes-plus
+description: >
+  A calm dark look for the Hermes desktop app: colors, line icons, agent faces,
+  model logos, usage rings and an optional wallpaper. Works on Windows, macOS
+  and Linux. No tools or hooks, the look lives in the desktop part.
+provides_tools: []
+provides_hooks: []
