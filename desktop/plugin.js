@@ -1258,6 +1258,13 @@ ${W}, ${W}[data-custom-skin], ${W}:not([data-custom-skin])[data-artwork-dark] {
   --muted-foreground: #c0c0c8 !important;
   --color-muted-foreground: #c0c0c8 !important;
 }
+/* a translated dock would anchor the fixed picture to itself: center it without translate */
+${W} [data-slot='composer-dock'][data-redesigned-composer]:not([data-popped-out], [data-hud-shell] *, [data-chat-landing='true']:not([data-chat-empty-owned]) *) {
+  left: 0 !important;
+  right: 0 !important;
+  margin-inline: auto !important;
+  translate: none !important;
+}
 ${W} .portal-composer-shell { background: rgb(13 13 17 / .4) !important; }
 ${W} [data-redesigned-composer] [data-slot='composer-surface'] { background-color: rgb(21 21 26 / .6) !important; }
 
